@@ -1,0 +1,14 @@
+yls-autohome/
+│
+├── index.html
+├── style.css
+├── script.js
+│
+├── images/
+│   ├── hero.jpg
+│   ├── detail1.jpg
+│   ├── detail2.jpg
+│   ├── lawn1.jpg
+│   └── logo.png
+│
+└── README.md
